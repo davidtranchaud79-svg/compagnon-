@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Union Compagnonnique • Admin</title>
+  <meta name="theme-color" content="#5A0D0D" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./assets/logo_union.png" />
+  <link rel="apple-touch-icon" href="./assets/logo_union.png" />
+  <link rel="stylesheet" href="./style.css" />
+  <!-- Chart.js for dashboard -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="./assets/logo_union.png" class="logo-img" alt="Union Compagnonnique" />
+    </div>
+    <nav>
+      <button data-view="dashboard">🏛 Tableau de bord</button>
+      <button data-view="cotisations">🧾 Cotisations</button>
+      <button data-view="logements">🏠 Logements & Baux</button>
+      <button data-view="bnb">🛏 Séjours BnB</button>
+      <button data-view="banquets">🍽 Banquets</button>
+      <button data-view="encaissements">💳 Encaissements</button>
+      <button data-view="params">⚙︎ Paramètres</button>
+    </nav>
+    <footer>v15.2 • Devoir & Métier</footer>
+  </aside>
+  <main id="app">
+    <section id="view"></section>
+  </main>
+  <script>
+    // Config bootstrap: you can prefill these; UI settings will override and persist to localStorage
+    window.UNION_CONFIG = { API_BASE: "", API_TOKEN: "" };
+  </script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
